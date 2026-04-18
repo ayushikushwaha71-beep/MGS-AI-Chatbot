@@ -1,5 +1,3 @@
-# second-round-assignm-final-13617-nilesh
-
 # 🤖 Chatbot Application with AI Integration
 
 ## 📌 Overview
@@ -203,12 +201,10 @@ POST /api/chat
 ---
 
 ## 👨‍💻 Author
-
-**MultiGenesys Software Pvt. Ltd.**
-Nilesh Bhausaheb Wankhede - BTech in Information Technology
+ Ayushi Kushwaha
 
 ---
 
 ## 🏁 Conclusion
 
-This project demonstrates the implementation of **AI integration, Redux-based state management, and modern frontend development practices**, fulfilling all assignment requirements while maintaining clean architecture and user experience 🚀
+This project demonstrates the implementation of **AI integration, Redux-based state management, and modern frontend development practices**, fulfilling all assignment requirements while maintaining clean architecture and user experience 
